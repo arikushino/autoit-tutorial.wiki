@@ -1,4 +1,4 @@
-``## Giới thiệu
+## Giới thiệu
 Chào mọi người hôm nay [Ariku shino](https://www.facebook.com/ariku.shino) phối hợp cùng [Nguyễn Sơn](https://www.facebook.com/nhsonit) xin phép được hướng dẫn mọi người về auto it, tutorial này sẽ được luân phiên lập lịch viết bởi chúng tôi. trước tiên chúng tôi cảm ơn các bạn đã chú ý quan tâm.
 
 ## Auto it là gì?
