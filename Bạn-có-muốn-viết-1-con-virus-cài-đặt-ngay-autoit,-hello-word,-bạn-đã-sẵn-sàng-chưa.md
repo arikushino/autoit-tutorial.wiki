@@ -31,6 +31,7 @@ có một điều là để code autoit các bạn có thể dùng bâ�
 
 
 bây giờ các bạn xóa hết nội dung trong file txt kia đi :)) k xóa cũng đc :))) rùi pate đoạn code này vào nhé
+
 `#include <MsgBoxConstants.au3>`
 
 `MsgBox($MB_OK, "Tutorial", "Hello World!")`
