@@ -31,9 +31,9 @@ có một điều là để code autoit các bạn có thể dùng bâ�
 
 
 bây giờ các bạn xóa hết nội dung trong file txt kia đi :)) k xóa cũng đc :))) rùi pate đoạn code này vào nhé
-`#include <MsgBoxConstants.au3>
+`#include <MsgBoxConstants.au3>`
 
-MsgBox($MB_OK, "Tutorial", "Hello World!")`
+`MsgBox($MB_OK, "Tutorial", "Hello World!")`
 
 các bạn ấn **ctrl + s** để lưu lại, sau đó các bạn chuột phải vào file mã nguồn **run scirpt** xem điều gì sảy ra
 ![hello word autoit](https://www.autoitscript.com/autoit3/docs/tutorials/helloworld/msgbox2.png)
