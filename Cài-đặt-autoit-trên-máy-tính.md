@@ -9,4 +9,8 @@ theo wiki thì 1:
 Ban đầu AutoIt được thiết kế để tự động cấu hình cho hàng ngàn máy tính cá nhân. Theo thời gian, **AutoIt** trở thành một ngôn ngữ đầy sức mạnh với sự hỗ trợ các biểu thức phức tạp, hàm do người dùng tự định nghĩa, các vòng lặp và mọi thứ mà một người lập trình kịch bản dày dặn mong đợi.
 ## Cài đặt autoit thế nào ?
 Để cài đặt autoit các bạn làm theo hướng dẫn sau
+**Tìm kiếm google** với từ khóa **autoit**
 ![tìm kiếm địa chỉ sau](https://1.bp.blogspot.com/-y4KuM0b4YTs/WQlJy_7_onI/AAAAAAAAAAg/-EIbgLZ8GXsEpxjRwZBFAm__d8YNW9_cwCLcB/s1600/p1-1.PNG)
+
+hoặc bạn cũng có thể truy [cập liên kết này](https://www.autoitscript.com/site/autoit/downloads/)
+![Download autoit](https://3.bp.blogspot.com/-2DGcnU5gxVw/WQlMG1A2hwI/AAAAAAAAAAw/gbsvMrZQOywjQ8NJJcIOeT85n2CNZ8pLwCLcB/s1600/p1-2.PNG)
