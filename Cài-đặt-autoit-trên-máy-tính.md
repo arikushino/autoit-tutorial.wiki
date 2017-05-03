@@ -1,0 +1,12 @@
+## Giới thiệu
+Chào mọi người hôm nay [Ariku shino](https://www.facebook.com/ariku.shino) phối hợp cùng [Nguyễn Sơn](https://www.facebook.com/nhsonit) xin phép được hướng dẫn mọi người về auto it, tutorial này sẽ được luân phiên lập lịch viết bởi chúng tôi. trước tiên chúng tôi cảm ơn các bạn đã chú ý quan tâm.
+
+## Auto it là gì?
+autoit là một ngôn ngữ kịch bản, nó sẽ giúp các bạn viết ra những tool auto tự động làm một công việc gì đó, và **có thể** mình sẽ hướng dẫn các bạn viết một vài con virus đơn giản .
+
+theo wiki thì 1: 
+**AutoIt** (phát âm aw-toe-it)[2] là một ngôn ngữ lập trình được cung cấp miễn phí, có dạng kịch bản giống như BASIC được thiết kế để tự động hóa các** GUI** (Graphic User Interface: giao diện người dùng) và các thao tác thường dùng. Nó là sự phối hợp của việc giả lập nhấn phím, di chuyển chuột và thao tác trên cửa sổ/control (control là các đối tượng tương tác được trên cửa sổ, ví dụ như là **button **- nút bấm) để thực hiện tự động các tác vụ theo cách thức mà các ngôn ngữ khác không thể làm hoặc làm không chuẩn xác.** AutoIt** có dung lượng rất nhỏ gọn, có thể chạy độc lập trên tất cả các phiên bản của Windows mà không cần các runtime để làm nền. Tuy nhiên, kể từ phiên bản v3.3, AutoIt đã không còn hỗ trợ cho Windows 9x và Win NT 4.0.
+Ban đầu AutoIt được thiết kế để tự động cấu hình cho hàng ngàn máy tính cá nhân. Theo thời gian, **AutoIt** trở thành một ngôn ngữ đầy sức mạnh với sự hỗ trợ các biểu thức phức tạp, hàm do người dùng tự định nghĩa, các vòng lặp và mọi thứ mà một người lập trình kịch bản dày dặn mong đợi.
+## Cài đặt autoit thế nào ?
+Để cài đặt autoit các bạn làm theo hướng dẫn sau
+![tìm kiếm địa chỉ sau](https://www.dropbox.com/s/up8adrbgn4uqwa5/p1-1.PNG?dl=0)
